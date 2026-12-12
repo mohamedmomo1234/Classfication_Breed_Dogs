@@ -221,7 +221,7 @@ EfficientNetB0:	0.9796	& 0.9801 &	0.9781	& 0.9783 &	4062381	& 2124.7376
 DenseNet121:    0.9755	& 0.9772 &	0.9739	& 0.9746 & 7047754	& 4099.6434
 
 
-##by Mohamed Said & Hassan Hany & Gamal Ahmed & Hamza Elturkly & Mohamed Hammed
+##by Mohamed Said & Hassan Hany & Amer Khaled & Hamza Elturkly & Mohamed Hammed
 
 
 
